@@ -18,7 +18,7 @@ form.addEventListener("submit", function(e)  {
         mensaje.style.color = "green";
 
         setTimeout(() => {
-            window.location.href = "/html/principal.html"
+            window.location.href = "../html/principal.html"
         }, 1000);
     } else {
         mensaje.textContent ="Usuario  o contraseña incorrectos";
